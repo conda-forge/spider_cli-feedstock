@@ -1,5 +1,5 @@
 context:
-  version: "2.54.7"
+  version: "2.54.8"
 
 package:
   name: spider_cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/spider-rs/spider/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 9bceea7805ba686f2704dbf6ec82dbe17a4f98a07cf42b90a4fb9f9d95681b0a
+  sha256: 6551653cfff5a2d4843e8ec78f2244dcaf00e4dcf3bcb08c845f389f66cb684e
 
 build:
   number: 0
