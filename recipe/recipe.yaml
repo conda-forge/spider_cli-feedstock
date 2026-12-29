@@ -1,5 +1,5 @@
 context:
-  version: "2.55.0"
+  version: "2.55.2"
 
 package:
   name: spider_cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/spider-rs/spider/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 4a533680fc19068153572143c7b2c10d6b605a16daa6bcc336e9d9c1ddf3d813
+  sha256: 0b2cb376d9ecd16712a20c6e1f864e73d0b89142386285e34b088ce159d2cf75
 
 build:
   number: 0
@@ -24,9 +24,9 @@ build:
     content:
       - let prefix = $env.LIBRARY_PREFIX? | default $env.PREFIX
       # build main app and generate license data
-      - cd spider_cli
+      - cd crates/spider_cli
       - ^cargo auditable install --path=. --root=($prefix) --no-track --locked --bins
-      - ^cargo-bundle-licenses --format=yaml --output=../THIRDPARTY.yml
+      - ^cargo-bundle-licenses --format=yaml --output=../../THIRDPARTY.yml
 
 requirements:
   build:
